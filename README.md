@@ -1,23 +1,17 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:0F766E,100:14B8A6&height=210&section=header&text=AHMAD%20KHALED&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20STUDENT%20%7C%20SOHAG%20NATIONAL%20UNIVERSITY&descAlignY=58&descSize=17" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:0F766E,100:14B8A6&height=210&section=header&text=AHMAD%20KHALED&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Artificial%20Intelligence%20Student&descSize=20&descAlignY=55&descAlign=50" />
 
-<h2> Artificial Intelligence & Computer Science </h2>
-
-<p>
-  🎓 AI Student @ Sohag National University, Egypt
-</p>
-
-<p>
-  Interested in Artificial Intelligence, Machine Learning, and Software Development.
-</p>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=14B8A6&center=true&vCenter=true&width=600&lines=AI+%26+Computer+Science+Student;Python+%7C+C%2B%2B+%7C+Machine+Learning;Building+Hardware+%26+Vision+Projects" alt="Typing SVG" />
 </a>
 
-<a href="mailto:YOUR-EMAIL">
-  <img src="https://img.shields.io/badge/EMAIL-14B8A6?style=for-the-badge&logo=gmail&logoColor=white"/>
+<p>🎓 AI Student @ Sohag National University, Egypt</p>
+
+<p>Interested in Artificial Intelligence, Machine Learning, and Software Development.</p>
+
+<a href="https://www.linkedin.com/in/ahmed-khaled-7502aa449">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 </div>
@@ -33,20 +27,38 @@ Major      : Artificial Intelligence
 Field      : Computer Science
 Country    : Egypt
 Interests  : AI, Machine Learning, Programming & Technology
+```
 
+<h2 align="center">🛠️ TECHNICAL INTERESTS</h2>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-14B8A6?style=for-the-badge&logo=probot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
-## How to put it on your GitHub
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
-<list marker="number" gap={2}>
-  <list-item>Open your GitHub account.</list-item>
-  <list-item>Create a **new public repository**.</list-item>
-  <list-item>Name the repository exactly the same as your GitHub username (not Ahmad Khaled unless that is your username).</list-item>
-  <list-item>Tick **Add a README file** and create the repository.</list-item>
-  <list-item>Open `README.md`, click the pencil icon, delete the old content, and paste the code above.</list-item>
-  <list-item>Replace `YOUR-GITHUB-USERNAME`, `YOUR-LINKEDIN-USERNAME`, and `YOUR-EMAIL` with your actual details, then commit the changes.</list-item>
-</list>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmad-Khaled2008&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad-Khaled2008&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-**One important detail:** The programming and AI badges are a showcase of technologies and areas of interest, not a claim that you've mastered all of them. You can update them as you learn.
+<h2 align="center">🤝 LET'S CONNECT</h2>
 
-Send me your **GitHub username**, and I’ll customize the code with your actual profile links and statistics.
+<p align="center">
+  <a href="https://github.com/Ahmad-Khaled2008">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ahmed-khaled-7502aa449">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:0B132B,50:0F766E,100:14B8A6&height=110&section=footer" />
+</div>
